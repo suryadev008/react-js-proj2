@@ -1,10 +1,18 @@
 import Container from 'react-bootstrap/Container';
-import TypesExample from './TypesExample';
+import Slider from './Slider';
+import NavbarComp from './NavbarComp'
+import Row from 'react-bootstrap/Row';
+import Col from 'react-bootstrap/Col';
 
 function ContainerExample() {
   return (
-    <Container>
-      <TypesExample />
+    <Container fluid >
+      <Row>
+        <Col>
+          <NavbarComp />
+          <Slider />
+        </Col>
+      </Row>
     </Container>
   );
 }
